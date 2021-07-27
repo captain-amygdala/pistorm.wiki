@@ -8,8 +8,24 @@ A2. There is a WIP board for the A600 which is unreleased right now due to the c
 
 A3. Amiga 1200 support will come in the form of a 32-bit PiStorm once the 16-bit version is some kind of stable. at this time it is an idea with no actual work having started on it yet.
 
-Q. **How do I enable and use RTG?**
+Q. **How do I enable and use RTG?**  
 A. Please see the instructions [here](https://github.com/captain-amygdala/pistorm/tree/main/platforms/amiga/rtg)
 
-Q. Where can I order a PiStorm?
+Q. **Where can I order a PiStorm?**  
 A. Use the pinned form in the #signup channel of discord and you can either start a group buy or join another person's group buy to get a PiStorm for a really good price (dependent on ability to order the CPLD from JLCPCB. At this time the silicon shortage is playing havoc with the ultra cheap group-buys.)
+
+Q. Where can I find the current files to make my own PiStorm
+A. Look in the Release Files section and currently #pistorm-rev-b  has a zip containing gerber files, BOM and placement files for submitting to JLCPCB
+
+Q. **How much does a PiStorm cost?**  
+A. There is no simple answer Current Chip shortages mean you cannot get them 100% assembled by JLC The SMD fully assembled price should not be much more than around $20USD (local delivery and taxes not withstanding) for the A500 version. but each group buy operator may have their own costs to deal with so please understand variations in pricing. However the CPLD needs to be purchased and fitted seperately now and this introduces much variability into the cost. True group buy 100% assembled cost is around $15 but the hand built nature of the final board means $40 is a more typical price
+
+Q. **How do I order for JLC PCB? I've never ordered PCB's or PCB Assembly before...**
+A. follow this [guide](https://docs.google.com/document/d/1ORX4mLhMJySeeOtXmMbgd80VhJ2JcimCRQQjqB2-QJE/edit?usp=sharing)
+
+Q. **I cant find any of the CPLDs, Where are there  EPM570T100C5 that don't have a stupid long lead time**  
+A. The 570 seems to be EOL but the EPM240T100 (I5N or C5N) is a suitable substitute and the build files specify them in the BOM (by LCSC part number but the reference is still the old part name) - however both are hard to source now, and JLC has neither generally right now
+
+Q. **What is available now?**  
+A. A PiStorm adapter board for a Pi3A+ to fit in the DIP64 of an A500(+), A1000, A2000 (or in the CPU slot on a riser card) and CDTV. Versions that are Work In Progress are A600, and A2000 CPU slot. 
+A1200/3000/4000 versions are future projects at this time. Pi 4 support is coming soon and CM4 adapter boards are also being looked at.
