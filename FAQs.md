@@ -1,7 +1,7 @@
 Q. **Can I use a Pi 2 / 3B / 4 / whatever with PiStorm**  
 A. The PiStorm is only compatible with the Pi 3 series, specifically the Pi 3A+. It is not (yet) compatible with the Pi 4 and a Pi 3B will need physical modifications or a taller stacking header block to fit to the board.
 
-Q. **Can I use PiStorm in my Amiga 1200 / 2000 / 600?**
+Q. **Can I use PiStorm in my Amiga 1200 / 2000 / 600?**  
 A1. The current standard DIP64 PiStorm can be used in an A2000 either in the same was an A500 by replacing the 68K CPU chip or with a CPU Slot riser. A dedicated CPU slot version is still WIP.
 
 A2. There is a WIP board for the A600 which is unreleased right now due to the current firmware being incompatible with the A600. once a compatible firmware is released, the A600 board will be available
