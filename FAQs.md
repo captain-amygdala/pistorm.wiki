@@ -14,7 +14,7 @@ A. Please see the instructions [here](https://github.com/captain-amygdala/pistor
 Q. **Where can I order a PiStorm?**  
 A. Use the pinned form in the #signup channel of discord and you can either start a group buy or join another person's group buy to get a PiStorm for a really good price (dependent on ability to order the CPLD from JLCPCB. At this time the silicon shortage is playing havoc with the ultra cheap group-buys.)
 
-Q. Where can I find the current files to make my own PiStorm  
+Q. **Where can I find the current files to make my own PiStorm**  
 A. Look in the Release Files section of the discord server and currently #pistorm-rev-b channel has a zip containing gerber files, BOM and placement files for submitting to JLCPCB
 
 Q. **How much does a PiStorm cost?**  
