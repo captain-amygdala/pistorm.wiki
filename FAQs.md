@@ -58,3 +58,12 @@ A. The 74LVC16373 is interchangeable with the 74LVC16374 (and A variants of both
 
 Q. **Can I use a Pi Zero with a PiStorm?**  
 A. Not currently but in the WIP PROTO4 firmware there is experimental compatibility now with any Pi with a 40 pin header to work. Including a zero. Though it only makes it slightly faster than a stock A500+/A600. ![speeeeeeed demon](https://cdn.discordapp.com/attachments/800296283378155560/839194474638868540/PXL_20210504_173811624.jpg)
+
+Q. **Is there a spare GPIO pin to initiate a shutdown?**  
+A. No the whole GPIO band is in use getting 68k data to and from the amiga. And see above about shutting the pi down.
+
+Q. **Are you sure? Really really really sure?**  
+A. Yes
+
+Q. **What about the camera port? I read that there's unused GPIO there?**  
+A. No. There are plans to use the CSI2 port to pass native RGB data from Denise to have a single HDMI that handles both RTG modes and native Denise modes as a passthrough.
