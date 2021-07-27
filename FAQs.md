@@ -38,3 +38,23 @@ A. At this point it's unknown as the major component in the PiStorm build (the C
 
 Q. **How do I enable and use the PiSCSI interface?**  
 A. Please see the instructions [here](https://github.com/captain-amygdala/pistorm/tree/main/platforms/amiga/piscsi)
+
+Q. **Sysbench is showing < 20x the speed of an A600, I think it should be faster, what gives?**  
+A. Check your power supply. If the 5V rail drops too low the Pi intentionally underclocks itself significantly to stay stable. Setting 'force-turbo' entry in /boot/config.txt may improve things, and there may be evil fire breathing dragons doing this.
+
+Q. **I am an ultra n00b with linux and raspberry pi's. And I fear the terminal. Is there an easy to install one-click setup or guide?**  
+A. At the moment PiStorm is very early stage development and is far from a finished product, that is in a constant state of flux. If you want to start using it now you should be comfortable with setting up Raspberry pi's, using the command line terminal, connecting via SSH, using git clone and generally be OK with stuff not working as you might expect. If you are not OK with this then maybe wait til the project is a bit more mature. 
+Having said that, if you interested in helping out to achieve making it totally noob friendly then feel free to pitch in! (like contributions to this wiki)
+
+Q. **There are different versions of the EPM240 and EPM570 CPLDs available, which ones can I use?**  
+A. You can use EPM240T100 or EPM570T100 in either the C5, I5 or A5 variants. Whilst others are available (for example C4, C3, etc) you may have issues going forward as the firmware develops, so while they may work now, they may not in the future. The recommendation is to use one of those mentioned above and you are good to go.  
+It has also been confirmed that the GT variant (eg. EPM570GT100C5N, or EPM240GT100C5N) also work. PLEASE NOTE that the GT version requires 1.8v VCC_INT, so to use these on PiStorm you have to populate U9 with an LM1117-1.8 and remove R5.
+
+Q. **How can I shutdown the Pi before the Amiga to avoid corruption of the SD card?**  
+A. The risk of corruption of the SD card is extremely low. In the hundreds of times the developers of PiStorm have power cycled Amigas we have not observed a corruption due to this. It is recommended (as with all Amigas in general) that you wait until any disk access is completed before powering down the Amiga. It is also highly recommended that you take backups of anything valuable on your SD card such as HDF images. This is also because SD cards are not SSDs, they do not have the relocation, self-repair and wear-levelling features of SSDs and are much more susceptible to hardware failure. All that being said are CLI and GUI tools made for the Amiga which is in a small HDF mounted by default in the current main branch which contains a few useful utilities. The Pistorm interaction tool (simply "Pistorm" in the Pistorm HDF image) will allow you to perform a number of tasks including a "safe shutdown" of the pi before you power off. Essentially analagous to having to "park" hard drive heads before powering them off BITD.
+
+Q. **The 74LVC16373 is out of stock is there any alternative that can be used?**  
+A. The 74LVC16373 is interchangeable with the 74LVC16374 (and A variants of both e.g. 16373A) so you are free to use either. Ideally they need to be the TSSOP package, but the SSOP version has been used, but is an extremely tight fit on the pads.
+
+Q. **Can I use a Pi Zero with a PiStorm?**  
+A. Not currently but in the WIP PROTO4 firmware there is experimental compatibility now with any Pi with a 40 pin header to work. Including a zero. Though it only makes it slightly faster than a stock A500+/A600. ![speeeeeeed demon](https://cdn.discordapp.com/attachments/800296283378155560/839194474638868540/PXL_20210504_173811624.jpg)
