@@ -14,13 +14,13 @@ A. Please see the instructions [here](https://github.com/captain-amygdala/pistor
 Q. **Where can I order a PiStorm?**  
 A. Use the pinned form in the #signup channel of discord and you can either start a group buy or join another person's group buy to get a PiStorm for a really good price (dependent on ability to order the CPLD from JLCPCB. At this time the silicon shortage is playing havoc with the ultra cheap group-buys.)
 
-Q. Where can I find the current files to make my own PiStorm
-A. Look in the Release Files section and currently #pistorm-rev-b  has a zip containing gerber files, BOM and placement files for submitting to JLCPCB
+Q. Where can I find the current files to make my own PiStorm  
+A. Look in the Release Files section of the discord server and currently #pistorm-rev-b channel has a zip containing gerber files, BOM and placement files for submitting to JLCPCB
 
 Q. **How much does a PiStorm cost?**  
 A. There is no simple answer Current Chip shortages mean you cannot get them 100% assembled by JLC The SMD fully assembled price should not be much more than around $20USD (local delivery and taxes not withstanding) for the A500 version. but each group buy operator may have their own costs to deal with so please understand variations in pricing. However the CPLD needs to be purchased and fitted seperately now and this introduces much variability into the cost. True group buy 100% assembled cost is around $15 but the hand built nature of the final board means $40 is a more typical price
 
-Q. **How do I order for JLC PCB? I've never ordered PCB's or PCB Assembly before...**
+Q. **How do I order for JLC PCB? I've never ordered PCB's or PCB Assembly before...**  
 A. follow this [guide](https://docs.google.com/document/d/1ORX4mLhMJySeeOtXmMbgd80VhJ2JcimCRQQjqB2-QJE/edit?usp=sharing)
 
 Q. **I cant find any of the CPLDs, Where are there  EPM570T100C5 that don't have a stupid long lead time**  
