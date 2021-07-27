@@ -1,3 +1,3 @@
 Welcome to the PiStorm wiki!
 
-This is just a test thing. There's nothing here yet.
+Check out the [FAQ's](https://github.com/captain-amygdala/pistorm/wiki/FAQs)
