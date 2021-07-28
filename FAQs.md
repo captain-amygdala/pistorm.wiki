@@ -1,4 +1,4 @@
-Q. **Where can I discuss things with you/join the community?**
+Q. **Where can I discuss things with you/join the community?**  
 A. We are most active on Discord - [Join the server here](https://discord.com/invite/j6rPtzxaNW)  
 you can also join our Facebook group if you dislike Discord here https://www.facebook.com/groups/pistorm/  
 Follow [Claude on twitter](https://twitter.com/Claude1079)  
