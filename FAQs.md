@@ -67,3 +67,90 @@ A. Yes
 
 Q. **What about the camera port? I read that there's unused GPIO there?**  
 A. No. There are plans to use the CSI2 port to pass native RGB data from Denise to have a single HDMI that handles both RTG modes and native Denise modes as a passthrough.
+
+Q. **The BOM doesn't reference U9, should it be populated?**   
+A. No, U9 is not required when using an EPM240T100 or EPM570T100. Stick to the BOM and you are all good.  
+If you are using a GT variant (eg. EPM570GT100C5N, or EPM240GT100C5N), then you will need to populate U9 with an LM1117-1.8 and remove R5 to provide the 1.8v that it requires. PLEASE NOTE this is ONLY required for the GT variant and MAX-V (currently unsupported).
+
+Q. **Are schematics available as well as the Gerber files?**  
+A. Yes. [Here is the Rev B](https://cdn.discordapp.com/attachments/833686489674154014/840365376168919080/Pistorm_Rev_B-1.pdf).
+
+Q. **What diagnostics can I run to test PiStorm?**  
+A. After flashing the CPLD, compile buptest in the pistorm folder by the following commands:  
+
+    chmod +x ./build_buptest.sh  
+    ./build_buptest.sh  
+    sudo ./buptest  
+ Buptest puts random data into the physical RAM on the amiga so must be run when fully assembled  
+
+------------------------------------------------------
+DO NOT RUN BUPTEST WHILE YOU HAVE THE EMULATOR RUNNING 
+------------------------------------------------------
+
+Q. **How do I start the PiStorm emulator on boot? How can I make it boot faster?**  
+A. There are multiple ways to do this, you can find a guide on the link below which covers how to have PiStorm start before the network connections have been initiated. There are also details on other things you can change to decrease boot times.  
+[Boot scripts](https://github.com/captain-amygdala/pistorm/tree/main/boot_scripts)
+
+Q. **How do I update the PiStorm software on my Raspberry Pi?**  
+A. Run the following commands from within your PiStorm folder:  
+`git pull`  
+`make clean`  
+`make`  
+If there have been any changes to the bitstream you will also need to update that by running `./flash.sh` (or `./flash_experimental.sh` for the experimental bitstream) again.  
+
+If using and older PiStorm build that does not have the updated flash commands:  
+For EPM570 CPLDs run:  
+    `sudo ./nprog.sh`
+For EPM240 CPLDs run:  
+    `sudo ./nprog_240.sh`
+
+Q. **Is there REALLY a GLOBAL shortage of chips? Isn't it just PS5's, GPUs and other high end stuff?**  
+A. Yes there is and not just 3080 GPUs. [Here's a good explainer on the reasons why](https://amp.theguardian.com/technology/2021/may/14/global-shortage-of-computer-chips-could-last-two-years-says-ibm-boss)
+
+Q: **[Game/Demo/Application] that I've tried does not work properly, music is too fast, game runs too slow, what's up?**  
+A: At this time, there are issues with the interrupts, and chipset/Chip RAM bandwidth is slightly lower (sometimes)than with a regular 68000 CPU due to CPLD bus translation, these issues are being worked on to be fixed in a later firmware update.
+
+Q: **Should I install the MMUlibs for use with the AmigaOS install on my PiStorm?**  
+A: No. The Musashi MMU emulation is not complete, or completely accurate. Adding MMU emulation to the mix only slows things down, and can cause problems that are difficult to diagnose.
+
+Q: **I'm getting vertical screen tearing and bits of windows / icons are left behind. How can I fix this?**  
+A: This appears to be an issue with fblit that comes with some ClassicWB installs, please try disabling this.
+
+Q: **What is "wip-crap", and how do I use it?**  
+A: "wip-crap" is the name of beeanyew's pistorm branch where many of the latest bleeding edge WIP features are being worked on and tested, it is specifically this: https://github.com/beeanyew/pistorm/tree/wip-crap  
+To use wip-crap, you have to do the following:  
+    `git clone https://github.com/beeanyew/pistorm.git` (or `git clone https://github.com/beeanyew/pistorm.git wipcrap` to clone it to a directory named wipcrap instead of pistorm.)
+Then follow these steps:  
+`cd pistorm` (or `cd wipcrap`, if you cloned it to a wipcrap directory)  
+`git checkout wip-crap` <- **This step is very important. Without it, you won't be using the wip-crap branch**.  
+`make`
+To update to the latest commit of the branch at any time, use  
+`git pull` 
+`make`  
+again.  
+If the emulator doesn't appear to be working properly after running make, proceed to do make clean and then make and wait for the compilation to finish, then run it again. If it's still not working, there's probably some issue that will be resolved soon.
+
+Q. **Where can I find the latest CPLD firmware?**  
+A. The latest firmware can always be [found here in this repo](https://github.com/captain-amygdala/pistorm). Any other bitstreams that you see posted on discord are purely experimental and are only meant for testing purposes. They are NOT recommended for general use, unless advised to do so.
+
+Q. **BUPTEST is showing me garbege mismatch errors and I can't find any solder problems on the PiStorm. What else can I do?**  
+A. Reseat all the chips in the Amiga and make sure the Amiga is working without the PiStorm in first. PiStorm won't fix a broken Amiga (unless it's a broken CPU.)  
+If you still can't track down the problem you may need to troubleshoot each data and address pin with breadboard and LED's to highlight where the errors might be. @abrugsch has a ready made tester board which is exactly that, an LED on every I/O line on the CPU socket. [it can be found here](https://github.com/abrugsch/pistormTester) along with tester code to run after assembling it
+
+Q. **My PiStorm programmed fine using nprog or flash scripts, so it is good, right?**  
+A. Programming the CPLD only tests that the CPLD powers up and the 4 JTAG pins work. So ~6 of its 100 pins are actually soldered correctly. Relatively speaking you probably only tested that 1% of the whole board works. Please see how to use "buptest" above as a next step.
+
+Q. **The semiconductor shortage seems to have been going on for months. Surely it's over by now?**  
+A. Nope. Just check some tech news sites. They are predicting it to go well into next year and beyond. It's now starting to affect contactless bank cards as well as CPLD's microcontrollers and GPU's. It's literally affecting every industry going.
+
+Q. **But I really really really neeeeeeeeeeeeeeed a PiStorm!**  
+A. That's not a question. And No, you don't. it's still VERY beta anyway, with many bugs still to resolve. it's not reliable enough to use as a main amiga accelerator for anything yet. you've been coping fine for 25 years without it, a few more months won't make any difference.
+
+Q: **Is there a "stock 68000 CPU mode" planned for the PiStorm to increase compatibility/run something at proper speed/etc?**  
+A: No, there is not. This does not mean that someone can't add something like that, but no one currently working on the project has their sights set on anything like this.  
+In the case of an Amiga, if you require stock 68000 operation and speed, you are better off putting the 68000 back in for now. While maprom and some other features do work when using 68000 emulation, many of the advanced things like PiSCSI and the RTG require a 32-bit CPU to work properly, and these would not be available unless someone adapted them to work on a CPU with a 24-bit address bus.
+
+Q. **I bought a PiStorm with a MAX-V chip and it doesn't flash successfully. How do I get it working?**  
+A1. You don't*. Return it to the seller for a refund. MAX-V is not supported (yet... see A2) and may not be for a considerable time for a variety of reasons. See this week in PiStorm for the full details https://linuxjedi.co.uk/2021/07/11/this-week-in-pistorm-2021-07-11/  
+
+A2. If you like to live dangerously, there is now a VERY BETA firmware but it significantly overclocks the CPLD and runs it out of spec  BY A LOT. functionality will be very dependent on silicon lottery if the sepcific chip you have can cope with the added speed. visit discord #beta-testing-maxv for bleeding edge details
