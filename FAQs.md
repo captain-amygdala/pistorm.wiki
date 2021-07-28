@@ -1,3 +1,9 @@
+Q. **Where can I discuss things with you/join the community?**
+A. We are most active on Discord - [Join the server here](https://discord.com/invite/j6rPtzxaNW)  
+you can also join our Facebook group if you dislike Discord here https://www.facebook.com/groups/pistorm/  
+Follow [Claude on twitter](https://twitter.com/Claude1079)  
+And also most of the usual amiga formus have discussions about PiStorm now too
+
 Q. **Can I use a Pi 2 / 3B / 4 / whatever with PiStorm**  
 A. The PiStorm is only compatible with the Pi 3 series, specifically the Pi 3A+. It is not (yet) compatible with the Pi 4 and a Pi 3B will need physical modifications or a taller stacking header block to fit to the board.
 
