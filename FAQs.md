@@ -93,14 +93,15 @@ A. There are multiple ways to do this, you can find a guide on the link below wh
 
 Q. **How do I update the PiStorm software on my Raspberry Pi?**  
 A. Run the following commands from within your PiStorm folder:  
-`git pull`  
-`make clean`  
-`make`  
+
+    git pull
+    make clean  
+    make  
 If there have been any changes to the bitstream you will also need to update that by running `./flash.sh` (or `./flash_experimental.sh` for the experimental bitstream) again.  
 
 If using and older PiStorm build that does not have the updated flash commands:  
 For EPM570 CPLDs run:  
-    `sudo ./nprog.sh`
+    `sudo ./nprog.sh`  
 For EPM240 CPLDs run:  
     `sudo ./nprog_240.sh`
 
@@ -123,10 +124,11 @@ To use wip-crap, you have to do the following:
 Then follow these steps:  
 `cd pistorm` (or `cd wipcrap`, if you cloned it to a wipcrap directory)  
 `git checkout wip-crap` <- **This step is very important. Without it, you won't be using the wip-crap branch**.  
-`make`
-To update to the latest commit of the branch at any time, use  
-`git pull` 
 `make`  
+To update to the latest commit of the branch at any time, use  
+
+    git pull
+    make  
 again.  
 If the emulator doesn't appear to be working properly after running make, proceed to do make clean and then make and wait for the compilation to finish, then run it again. If it's still not working, there's probably some issue that will be resolved soon.
 
