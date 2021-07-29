@@ -90,7 +90,7 @@ You will be prompted to reboot, so let it.
 
 Once you have rebooted, go back into **Workbench -> Prefs** and open **Screenmode**  
 Select the mode you want (try 1280x720 and HiColor first) and click Save.  
-The Pi will now switch it's HDMI output to display workbench so make sure you have a monitor attached and switch to it (If the Pi was booted without a monitor attached it may default to the composite out. You'll need to change some HDMI settings in config.txt to prevent that)
+The Pi will now switch it's HDMI output to display workbench so make sure you have a monitor attached and switch to it (If the Pi was booted without a monitor attached it may default to the composite out. You'll need to [change some HDMI settings in config.txt](https://raspberrypi.stackexchange.com/a/2171) to prevent that)
 
 ### You're done!
 Sit back and enjoy a cold drink with your new RTG enabled workbench!
