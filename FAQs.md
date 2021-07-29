@@ -15,7 +15,7 @@ A2. There is a WIP board for the A600 which is unreleased right now due to the c
 A3. Amiga 1200 support will come in the form of a 32-bit PiStorm once the 16-bit version is some kind of stable. at this time it is an idea with no actual work having started on it yet.
 
 Q. **How do I enable and use RTG?**  
-A. Please see the instructions [here](https://github.com/captain-amygdala/pistorm/tree/main/platforms/amiga/rtg)
+A. Please see the instructions [here](setup-rtg)
 
 Q. **Where can I order a PiStorm?**  
 A. Use the pinned form in the #signup channel of discord and you can either start a group buy or join another person's group buy to get a PiStorm for a really good price (dependent on ability to order the CPLD from JLCPCB. At this time the silicon shortage is playing havoc with the ultra cheap group-buys.)
