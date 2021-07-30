@@ -1,4 +1,5 @@
 Welcome to the PiStorm wiki!
+Ferry's master "Install all the things" [document from discord](PiStorm-Software-Installation)
 
 Check out the [FAQ's](FAQs)
 
