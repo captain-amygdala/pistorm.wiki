@@ -291,8 +291,8 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
 ## RTG  
 (There is also a graphical walkthrough at [Setup RTG](Setup-RTG) although it assumes you already have lha and DOpus installed)  
 
-28. For the RTG, you will need first to download two files from Aminet. You have two options: do it in another computer and copy via SFTP those files to the shared folder, the download links are:
-    https://aminet.net/util/arc/lha.run
+28. For the RTG, you will need first to download two files from Aminet. You have two options: do it in another computer and copy via SFTP those files to the shared folder, the download links are:  
+    https://aminet.net/util/arc/lha.run  
     https://aminet.net/driver/video/Picasso96.lha
 
     Remember that the shared folder is, by default, in /home/pi/pistorm/data/a314-shared.
@@ -412,9 +412,8 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
         ping www.google.com
 
 31. If you prefer to try "AmiTCP", follow these steps:  
-    Download it from Aminet in another computer and copy it to the shared folder via SFTP. The link is:
-
-        https://aminet.net/package/comm/net/AmiTCP-bin-30b2.lha
+    Download it from Aminet in another computer and copy it to the shared folder via SFTP. The link is:  
+    https://aminet.net/package/comm/net/AmiTCP-bin-30b2.lha
 
     Or do it directly from the RPi (if emulation is running, you can do it from a SSH shell connected to the RPi) with wget command:
 
