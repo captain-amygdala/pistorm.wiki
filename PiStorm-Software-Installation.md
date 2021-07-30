@@ -514,11 +514,11 @@ https://github.com/beeanyew/pistorm/tree/wip-crap
 
 https://linuxjedi.co.uk/2021/04/15/lightning-amiga-performance-with-pistorm/
 
-https://github.com/beeanyew/pistorm/tree/wip-crap/a314
+https://github.com/captain-amygdala/pistorm/tree/main/a314
 
 https://github.com/captain-amygdala/pistorm/tree/main/platforms/amiga/piscsi
 
-https://github.com/beeanyew/pistorm/tree/wip-crap/boot_scripts
+https://github.com/captain-amygdala/pistorm/tree/main/boot_scripts
 
 I'm sure I'm forgetting some other sources, but, as you can see almost all the info comes from original Claude's branch (now made as the Bnu's wip-crap one), the Bnu's wip-crap branch and from the Discord channel, I just gathered, compiled it and tried to put it in a single file. If you want more advanced features/options, you can go there and read.
 
