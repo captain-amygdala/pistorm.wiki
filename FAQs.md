@@ -2,6 +2,15 @@ Q. **Where can I discuss things with you/join the community?**
 A. We are most active on Discord - [Join the server here](https://discord.com/invite/j6rPtzxaNW)  
 you can also join our Facebook group if you dislike Discord here https://www.facebook.com/groups/pistorm/  
 Follow [Claude on twitter](https://twitter.com/Claude1079)  
+If you're Old Skool and want to join the discord discussions via IRC then we have an IRC bridge too:  
+On the Libera IRC network (irc.libera.chat):
+
+    - #PiStorm, bridged with the #general channel on Discord
+    - #PiStorm-hardware which is bridged with #hardware
+    - #PiStorm-firmware, bridged with #firmware
+    - #PiStorm-Amiga bridged with #software-amiga
+    - #PiStorm-pi, brigded with #software-pi
+    - #PiStorm-chat, bridged with #ot-and-chitchat
 And also most of the usual amiga formus have discussions about PiStorm now too
 
 Q. **Can I use a Pi 2 / 3B / 4 / whatever with PiStorm**  
