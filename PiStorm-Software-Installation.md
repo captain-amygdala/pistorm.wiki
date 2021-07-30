@@ -161,9 +161,10 @@ To force a git pull use
 ## Customizing Features
 
 Now, let's start copying some Amiga stuff to make the Amiga start with something more than a KS boot screen.
+
 19. Using the SFTP client from another computer, you can copy a ROM file for the emulator to load it. Even if it's the same you have, it will load faster than the original, physical one.
-	My recomendation is to copy it outside the "pistorm" directory, in /home/pi, so it will be not affected by git updates. BTW, you can also use the SFPT client to move files betwewen folders in the very RPi, or rename, delete them, etc.
-	For the emulator to use it, you will need to change one line in the config file. This can be done by typing in RPi terminal (you have to be in the pistorm directory):
+    My recomendation is to copy it outside the "pistorm" directory, in /home/pi, so it will be not affected by git updates. BTW, you can also use the SFPT client to move files betwewen folders in the very RPi, or rename, delete them, etc.
+    For the emulator to use it, you will need to change one line in the config file. This can be done by typing in RPi terminal (you have to be in the pistorm directory):
 
         nano default.cfg
 
@@ -289,8 +290,8 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
 
 ## RTG  
 (There is also a graphical walkthrough at [Setup RTG](Setup-RTG) although it assumes you already have lha and DOpus installed)  
-28. For the RTG, you will need first to download two files from Aminet. You have two options: do it in another computer and copy via SFTP those files to the shared folder, the download links are:
 
+28. For the RTG, you will need first to download two files from Aminet. You have two options: do it in another computer and copy via SFTP those files to the shared folder, the download links are:
     https://aminet.net/util/arc/lha.run
     https://aminet.net/driver/video/Picasso96.lha
 
