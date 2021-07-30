@@ -5,7 +5,7 @@ Index:
 * [Installation of PiStorm software](#Installation-of-PiStorm-software)
 * [Auto-starting PiStorm emulator](#Auto-starting-PiStorm-emulator)
 * [Customizing Features](#Customizing-Features)
-* [Advanced Features](#Advanced-Features-(RTG-A314-and-Networking))
+* [Advanced Features](#advanced-features-rtg-a314-and-networking)
     - [A314](#A314)
     - [RTG](#RTG)
     - [Networking](#Networking)
