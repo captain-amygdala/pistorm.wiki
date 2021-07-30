@@ -1,4 +1,15 @@
-# PiStorm Software Installation (Ferry's guide)
+# PiStorm Software Installation (Ferry's guide)  
+
+Index: 
+* [Raspberry Pi OS installation](#Raspberry-Pi-OS-installation)
+* [Installation of PiStorm software](#Installation-of-PiStorm-software)
+* [Auto-starting PiStorm emulator](#Auto-starting-PiStorm-emulator)
+* [Customizing Features](#Customizing-Features)
+* [Advanced Features](#Advanced-Features-(RTG-A314-and-Networking))
+    - [A314](#A314)
+    - [RTG](#RTG)
+    - [Networking](#Networking)
+* [Sources](#Sources)
 
 I will not cover here how to phisically assemble the PiStorm and the Raspberry Pi A+, although it should be pretty straightforward: in a A500, take out the CPU, put the PiSorm in its place (pins for the RPi on the left side, close to the left end of the computer) and connect the RPi on it (no possibility -well, smol…- of connecting it wrong).
 
@@ -495,7 +506,7 @@ Also, you can find customs distros in the #custom-distros chat at the PiStorm Di
 
 I myself prefer the "hard" but funny way of doing it step by step, that's how one learns.
 
-Now, the sources:
+## Sources
 
 https://github.com/captain-amygdala/pistorm
 
