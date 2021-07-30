@@ -287,7 +287,8 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
 
         copy dh99:a314/a314eth.device devs:
 
-## RTG
+## RTG  
+(There is also a graphical walkthrough at [Setup RTG](Setup-RTG) although it assumes you already have lha and DOpus installed)  
 28. For the RTG, you will need first to download two files from Aminet. You have two options: do it in another computer and copy via SFTP those files to the shared folder, the download links are:
 
     https://aminet.net/util/arc/lha.run
