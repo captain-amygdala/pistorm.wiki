@@ -187,7 +187,7 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
 
         dd if=/dev/zero of=./blank.hdf bs=1M count=2016
 
-    It will create a 2016MB HDF in the directory you are now. Again, I'd recommend to create it in the /home/pi directory, so files will not be affected with updates. You can modify the value after "count" to make larger/smaller HDF, but it MUST BE multiple of 504MB (504, 1008, 2016, 4032…)
+    It will create a 2016MB HDF in the directory you are now. Again, I'd recommend to create it in the /home/pi directory, so files will not be affected with updates. You can modify the value after "count" to make larger/smaller HDF. It can be any size but for optimum speed it SHOULD BE multiple of 504MB (504, 1008, 2016, 4032…) so that it gets properly detected with 16 heads in HDToolBox.
 21. Whatever the choice, you will need to modify the default.cfg file again. You have to be in the pistorm directory (or wherever the config file is located):
 
         sudo nano default.cfg
