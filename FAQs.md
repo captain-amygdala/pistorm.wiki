@@ -171,3 +171,9 @@ Q. **I bought a PiStorm with a MAX-V chip and it doesn't flash successfully. How
 A1. You don't*. Return it to the seller for a refund. MAX-V is not supported (yet... see A2) and may not be for a considerable time for a variety of reasons. See this week in PiStorm for the full details https://linuxjedi.co.uk/2021/07/11/this-week-in-pistorm-2021-07-11/  
 
 A2. If you like to live dangerously, there is now a VERY BETA firmware but it significantly overclocks the CPLD and runs it out of spec  BY A LOT. functionality will be very dependent on silicon lottery if the sepcific chip you have can cope with the added speed. visit discord #beta-testing-maxv for bleeding edge details
+
+Q. **Can I use an HDF from my NAS?**  
+A. Yes! although it will probably be as slow as a real amiga unless you have a very high performance NAS and network infrastructure.  
+First, you need to set up a mount point for your NAS share location. There are plenty of guides on how to do this by searching for `mount cifs share linux` in your search engine of preference and there are a few different ways, either by fstab: https://linuxize.com/post/how-to-mount-cifs-windows-share-on-linux/ or via a mount service: https://michlstechblog.info/blog/systemd-mount-examples-for-cifs-shares/  
+Once you have the NAS folder mounted into the linux file system you can simply add the path of your hdf into the PiStorm config file as such:  
+`setvar piscsi0 /mnt/mynas/amigafolder/workbench31.hdf`
