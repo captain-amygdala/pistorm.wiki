@@ -1,3 +1,10 @@
+## Contents
+* [Community](#community)
+* [Setup/Hardware](#setuphardware)
+* [Purchase/Building](#PurchaseBuilding)
+* [Troubleshooting](#troubleshooting)
+* [IMPORTANT WARNING](#do-not-run-buptest-while-you-have-the-emulator-running)
+
 ## Community  
 
 Q. **Where can I discuss things with you/join the community?**  
