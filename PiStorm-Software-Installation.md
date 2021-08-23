@@ -100,16 +100,16 @@ Let's go:
         make clean
         make
 
-**BEWARE: if you have modified any original files like default.cfg, doing "git pull" won't work.** you will have to force the pull which will delete your modified files so back them up them to a safe place. A better idea is to use a copy of default.cfg and use that with emulator.
+    **BEWARE: if you have modified any original files like default.cfg, doing "git pull" won't work.** You will have to force the pull which will delete your modified files so back them up them to a safe place. A better idea is to use a copy of default.cfg and use that with emulator.
 
     cp default.cfg myconfig.cfg
 
-To force a git pull use
+    To force a `git pull` use:
 
-    git reset --hard
-    git pull --ff-only
-    make clean
-    make
+        git reset --hard
+        git pull --ff-only
+        make clean
+        make
 
 16. You can now start the PiStorm emulator with a basic config by typing (again, you have to be in the pistorm directory)
 
@@ -169,7 +169,19 @@ To force a git pull use
 
         sudo pkill emulator
 
-    Once the proper software has been installed in the Amiga, you will also be able to do it from a CLI or even from the "Execute command…" WB menu option (it can be invoked by pressing RightAmiga+E)
+    If you installed emulator as a service, you can stop it with:
+
+        sudo systemctl stop pistorm.service
+
+    You can even disable the service with:
+
+        sudo systemctl disable pistorm.service
+
+    If you do so, you will have to start it by hand with:
+
+        sudo systemctl start pistorm.service
+
+    Once the proper software has been installed in the Amiga, you will also be able to do it from a CLI or even from the "Execute command…" WB menu option (it can be invoked by pressing RightAmiga+E), usign the `pi`command.
 
 ## Customizing Features
 
@@ -205,17 +217,17 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
     The reason for this recommendation is that HDF access is FASTER when the HDToolBox "disc" has 16 heads, and the 504MB-multiple sizes make HDToolBox automatically "detect" that number of heads. If you choose any other size, but want that extra speed, you can edit the disc definition in HDToolBox to manually enter those 16 heads.
 21. Whatever the choice, you will need to modify the default.cfg file again. You have to be in the pistorm directory (or wherever the config file is located):
 
-        sudo nano default.cfg
+        nano default.cfg
 
     Locate and uncomment (delete the #) the following lines
 
         #setvar piscsi
         #setvar piscsi0 PI0.hdf
 
-    Then, in the second line, change "PI0.hdf" for the name given to the HDF you copied over or the one you created (blank.hdf). Lines should look like this:
+    Then, in the second line, change "PI0.hdf" for the name given to the HDF you copied over or the one you created (amiga.hdf). Lines should look like this:
 
         setvar piscsi
-        setvar piscsi0 blank.hdf
+        setvar piscsi0 amiga.hdf
 
     Take advantage of the fact you are editing the config file to activate other functions that you will need later. Locate this lines and uncomment them, by deleting the # :
 
