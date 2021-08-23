@@ -239,7 +239,7 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
 
 **IMPORTANT NOTE: autoboot from a HD or HDF will work only from KS 2.x or newer**, it's a limitation of the KickStart version, not the PiStorm.
 
-# Advanced Features (RTG A314 and Networking)
+# Advanced Features (A314, RTG and Networking)
 22. If you chose the ready-made hdf, the system should boot as it did in UAE. You can go directly to step nr. 24.
     If you made a blank HDF, you will need to partition it. In order to do this, you'll need a system disk with HDToolBox, and you'll have to replace the SCSI_DEVICE_NAME in its icon from scsi.device to pi-scsi.device, so it can recognize the HDF as a hard disk.
 23. Once partitioned, install a system from diskettes or Gotek.
@@ -389,9 +389,10 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
 
     Add NAT rules to forward the requests from the amiga into the wi-fi:
 
-        sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE  
-        sudo iptables -A FORWARD -i wlan0 -o tap0 -m state --state RELATED,ESTABLISHED -j ACCEPT  
-        sudo iptables -A FORWARD -i tap0 -o wlan0 -j ACCEPT
+        sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
+        sudo iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+        sudo iptables -A FORWARD -o tap0 -m state --state RELATED,ESTABLISHED -j ACCEPT  
+        sudo iptables -A FORWARD -i tap0 -j ACCEPT
 
     Make the NAT rules persistent:
 
