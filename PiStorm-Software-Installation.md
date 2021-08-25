@@ -239,10 +239,10 @@ Now, let's start copying some Amiga stuff to make the Amiga start with something
 
 **IMPORTANT NOTE: autoboot from a HD or HDF will work only from KS 2.x or newer**, it's a limitation of the KickStart version, not the PiStorm.
 
-# Advanced Features (A314, RTG and Networking)
 22. If you chose the ready-made hdf, the system should boot as it did in UAE. You can go directly to step nr. 24.
     If you made a blank HDF, you will need to partition it. In order to do this, you'll need a system disk with HDToolBox, and you'll have to replace the SCSI_DEVICE_NAME in its icon from scsi.device to pi-scsi.device, so it can recognize the HDF as a hard disk.
 23. Once partitioned, install a system from diskettes or Gotek.
+# Advanced Features (A314, RTG and Networking)
 ## A314
 24. Once the system is installed and you have booted from it, you'll see a disk called "PiStorm", put there by the emulator/config file, with all the files you'll need for A314 emulation, network and RTG.
     First of all, let's copy all necessary files to the Amiga installation. Open a CLI window by pressing RightAmiga+E, then type newcli , then Enter. In the CLI, for the A314 emulation type:
