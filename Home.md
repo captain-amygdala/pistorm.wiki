@@ -6,4 +6,4 @@ Check out the [FAQ's](FAQs)
 
 Find the walkthrough for setting up [RTG here](setup-rtg)
 
-[Use of Sudo](use-of-sudo)
+You don't need (or should) use sudo all the time. Read [Use of Sudo](use-of-sudo) to see exactly when to and not to use it.
