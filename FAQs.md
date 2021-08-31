@@ -177,8 +177,23 @@ Q. **Where can I find the latest CPLD firmware?**
 A. The latest firmware can always be [found here in this repo](https://github.com/captain-amygdala/pistorm). Any other bitstreams that you see posted on discord are purely experimental and are only meant for testing purposes. They are NOT recommended for general use, unless advised to do so.
 
 Q. **BUPTEST is showing me garbege mismatch errors and I can't find any solder problems on the PiStorm. What else can I do?**  
-A. Reseat all the chips in the Amiga and make sure the Amiga is working without the PiStorm in first. PiStorm won't fix a broken Amiga (unless it's a broken CPU.)  
+A. Re-seat all the chips in the Amiga and make sure the Amiga is working without the PiStorm in first. PiStorm won't fix a broken Amiga (unless it's a broken CPU.)  
 If you still can't track down the problem you may need to troubleshoot each data and address pin with breadboard and LED's to highlight where the errors might be. @abrugsch has a ready made tester board which is exactly that, an LED on every I/O line on the CPU socket. [it can be found here](https://github.com/abrugsch/pistormTester) along with tester code to run after assembling it
+
+Q. **I inserted my Pi into the header wrong. Did I break something or how can I test it?**  
+A. GPIO pins frequently get damaged from mis-connections as they are only rated for 3.3v. Fortunately they can be tested.  
+**This MUST be run disconnected from the PiStorm**  
+Just power up the Pi with USB and do it outside the Amiga entirely.  
+Info from https://www.raspberrypi.org/forums/viewtopic.php?t=180505
+
+relevant commands:  
+
+    sudo apt-get install pigpio  
+    wget abyz.me.uk/rpi/pigpio/code/gpiotest.zip  
+    unzip gpiotest.zip  
+    sudo pigpiod  
+    ./gpiotest
+However, the bad news is that if it shows any of the GPIO's as having failed, then they are un-recoverable as they are internal to the main SoC (System on Chip) so the Pi must be relegated to a life that doesn't involve GPIO (or at least the broken ones) like as a Kodi, RetroPie or PiHole device.
 
 Q. **My PiStorm programmed fine using nprog or flash scripts, so it is good, right?**  
 A. Programming the CPLD only tests that the CPLD powers up and the 4 JTAG pins work. So ~6 of its 100 pins are actually soldered correctly. Relatively speaking you probably only tested that 1% of the whole board works. Please see how to use "buptest" above as a next step.
