@@ -174,7 +174,7 @@ again.
 If the emulator doesn't appear to be working properly after running make, proceed to do make clean and then make and wait for the compilation to finish, then run it again. If it's still not working, there's probably some issue that will be resolved soon.
 
 Q. **Where can I find the latest CPLD firmware?**  
-A. The latest firmware can always be [found here in this repo](https://github.com/captain-amygdala/pistorm). Any other bitstreams that you see posted on discord are purely experimental and are only meant for testing purposes. They are NOT recommended for general use, unless advised to do so.
+A. The latest firmware can always be [found here in this repo](https://github.com/captain-amygdala/pistorm). Any other bitstreams that you see posted on discord are purely experimental and are only meant for testing purposes. They are NOT recommended for general use, unless advised to do so. From the main repo, after you have confirmed you have the latest from git ( `git pull --ff-only` ) if there were changes reported to anything in the `nprog` folder, then there may have been a change to the firmware. use `./flash.sh` to flash the regular firmware and `./flash_experimental.sh` to flash the experimental firmware to your CPLD.(Experimental firmware sometimes has tweaks for systems that don't work too well with the regular firmware, like CDTV)
 
 Q. **BUPTEST is showing me garbege mismatch errors and I can't find any solder problems on the PiStorm. What else can I do?**  
 A. Re-seat all the chips in the Amiga and make sure the Amiga is working without the PiStorm in first. PiStorm won't fix a broken Amiga (unless it's a broken CPU.)  
