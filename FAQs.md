@@ -123,6 +123,11 @@ If you are using a GT variant (eg. EPM570GT100C5N, or EPM240GT100C5N), then you 
 Q. **Are schematics available as well as the Gerber files?**  
 A. Yes. [Here is the Rev B](https://cdn.discordapp.com/attachments/833686489674154014/840365376168919080/Pistorm_Rev_B-1.pdf).
 
+Q. **There is a short between two pins near C4 on my CPLD, is this an issue?**
+[Img](https://media.discordapp.net/attachments/833686489674154014/884058732651225088/Screenshot_2021-09-05-13-49-09-79_572064f74bd5f9fa804b05334aa4f912.jpg)  
+A. No as these pins are both connected to ground. The cause is simply that the soldermask separating these pins is extremely thin and some PCB manufacturers seem to have issue with it. The mask is also easily removed while hand soldering.  
+If these two pins are shorted, don't worry, all is fine. On the other hand, if any other pins are shorted then that is more of a cause for concern.  
+
 Q. **Is there REALLY a GLOBAL shortage of chips? Isn't it just PS5's, GPUs and other high end stuff?**  
 A. Yes there is and not just 3080 GPUs. [Here's a good explainer on the reasons why](https://amp.theguardian.com/technology/2021/may/14/global-shortage-of-computer-chips-could-last-two-years-says-ibm-boss)
 
