@@ -124,7 +124,7 @@ Q. **Are schematics available as well as the Gerber files?**
 A. Yes. [Here is the Rev B](https://cdn.discordapp.com/attachments/833686489674154014/840365376168919080/Pistorm_Rev_B-1.pdf).
 
 Q. **There is a short between two pins near C4 on my CPLD, is this an issue?**
-[Img](https://media.discordapp.net/attachments/833686489674154014/884058732651225088/Screenshot_2021-09-05-13-49-09-79_572064f74bd5f9fa804b05334aa4f912.jpg)  
+![solder bridge](https://media.discordapp.net/attachments/833686489674154014/884058732651225088/Screenshot_2021-09-05-13-49-09-79_572064f74bd5f9fa804b05334aa4f912.jpg)  
 A. No as these pins are both connected to ground. The cause is simply that the soldermask separating these pins is extremely thin and some PCB manufacturers seem to have issue with it. The mask is also easily removed while hand soldering.  
 If these two pins are shorted, don't worry, all is fine. On the other hand, if any other pins are shorted then that is more of a cause for concern.  
 
