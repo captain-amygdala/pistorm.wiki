@@ -27,7 +27,7 @@ And also most of the usual amiga formus have discussions about PiStorm now too
 
 Q. **I am an ultra n00b with linux and raspberry pi's. And I fear the terminal. Is there an easy to install one-click setup or guide?**  
 A. At the moment PiStorm is very early stage development and is far from a finished product, that is in a constant state of flux. If you want to start using it now you should be comfortable with setting up Raspberry pi's, using the command line terminal, connecting via SSH, using git clone and generally be OK with stuff not working as you might expect. If you are not OK with this then maybe wait til the project is a bit more mature. 
-Having said that, if you interested in helping out to achieve making it totally noob friendly then feel free to pitch in! (like contributions to this wiki)
+Having said that, if you are interested in helping out to achieve making it totally n00b friendly then feel free to pitch in! (like contributions to this wiki)
 
 Q. **How do I start the PiStorm emulator on boot? How can I make it boot faster?**  
 A. There are multiple ways to do this, you can find a guide on the link below which covers how to have PiStorm start before the network connections have been initiated. There are also details on other things you can change to decrease boot times.  
