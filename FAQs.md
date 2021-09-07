@@ -55,7 +55,7 @@ A1. The current standard DIP64 PiStorm can be used in an A2000 either in the sam
 
 A2. There is a WIP board for the A600 which is unreleased right now due to the current firmware being incompatible with the A600. once a compatible firmware is released, the A600 board will be available
 
-A3. Amiga 1200 support will come in the form of a 32-bit PiStorm once the 16-bit version is some kind of stable. at this time it is an idea with no actual work having started on it yet.
+A3. Amiga 1200 support will come in the form of a 32-bit PiStorm once the 16-bit version is some kind of stable. at this time it is an idea with no actual work having started on it yet although prototype PCB's have been made.
 
 Q. **How do I enable and use RTG?**  
 A. Please see the instructions [here](setup-rtg)
