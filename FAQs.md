@@ -84,6 +84,13 @@ In the case of an Amiga, if you require stock 68000 operation and speed, you are
 
 ## Purchase/Building  
 
+Q. **What are all the different PiStorm variants everyone keeps talking about? PiStorm32? PiStorm600? which one do I need? HALP!**  
+A. 
+* **PiStorm** - The original. or O.G. sometimes called PiStorm16 or PiStorm DIP. This is the one that everyone knows about and fits into the DIP64 socket of the 68000 CPU replacing it directly. Can be (currently) used in an A500, CDTV(with experimental firmware) A1000, A2000 models by directly replacing the CPU (some relocation or creative case alterations may be required) or in the CPU slot of an A2000 with a CPU slot adapter. **Usable but should still be considered BETA at this time**  
+* **PiStorm2K** - A variant of the O.G. which directly plugs into the A2000 CPU slot. **Currently WIP**  
+* **PiStorm600** - A variant of the O.G. specifically for A600 with a PLCC CPU clip-on socket. **Currently awaiting compatible firmware**  
+* **PiStorm32** - 32-bit PiStorm for 32-bit Amigas starting with A1200 _**VERY VERY**_ **early stage development**  
+
 Q. **Where can I order a PiStorm?**  
 A. Use the pinned form in the #signup channel of discord and you can either start a group buy or join another person's group buy to get a PiStorm for a really good price (dependent on ability to order the CPLD from JLCPCB. At this time the silicon shortage is playing havoc with the ultra cheap group-buys.)
 
