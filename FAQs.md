@@ -91,6 +91,10 @@ A.
 * **PiStorm600** - A variant of the O.G. specifically for A600 with a PLCC CPU clip-on socket. **Currently awaiting compatible firmware**  
 * **PiStorm32** - 32-bit PiStorm for 32-bit Amigas starting with A1200 _**VERY VERY**_ **early stage development**  
 
+Q. **There are** ***PICTURES*** **of PiStorm32. Wh3n cAn i haZ 1 aLredy???!!?!**  
+A. Those pictures are all that exists of PiStorm32. Claude has literally just had the prototype delivered and (as of September 8th) he's taken a few pictures of it put together but that's as far as it's got. There's LOTS of work to do as it's totally different to PiStorm O.G. - Different bus protocol, different FPGA, CM4 has more GPIO available. barely anything from PiStorm OG will be usable.  
+You're looking at the earliest of 2022 before we'll be near ready to start putting them into people's hands and even that is a bit optimistic.
+
 Q. **Where can I order a PiStorm?**  
 A. Use the pinned form in the #signup channel of discord and you can either start a group buy or join another person's group buy to get a PiStorm for a really good price (dependent on ability to order the CPLD from JLCPCB. At this time the silicon shortage is playing havoc with the ultra cheap group-buys.)
 
