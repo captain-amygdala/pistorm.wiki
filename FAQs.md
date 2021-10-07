@@ -48,7 +48,7 @@ Q. **How do I order from JLC PCB? I've never ordered PCB's or PCB Assembly befor
 A. follow this [guide](https://docs.google.com/document/d/1ORX4mLhMJySeeOtXmMbgd80VhJ2JcimCRQQjqB2-QJE/edit?usp=sharing)
 
 Q. **I cant find any of the CPLDs, Where are there EPM570T100C5 that don't have a stupid long lead time**  
-A. The 570 seems to be EOL but the EPM240T100 or GT variants (EPM240GT100) of both (I5N, C5N or A5N) are also suitable substitute and the build files specify them in the BOM (by LCSC part number but the reference is still the old part name) - however both are hard to source now, and JLC has neither generally right now. If a GT variant is chosen, the the 1.8v regulator in U9 needs to be specified and the 0 Ohm resistor in R4 needs to be removed.  
+A. The 570 seems to be EOL but the EPM240T100 or GT variants (EPM240GT100) of both (I5N, C5N or A5N) are also suitable substitute and the build files specify them in the BOM (by LCSC part number but the reference is still the old part name) - however both are hard to source now, and JLC has neither generally right now. If a GT variant is chosen, the the 1.8v regulator in U9 needs to be specified and the 0 Ohm resistor in R5 needs to be removed.  
 
 Q. **What is available now?**  
 A. A PiStorm adapter board for a Pi3A+ to fit in the DIP64 of an A500(+), A1000, A2000 (or in the CPU slot on a riser card) and CDTV. Versions that are Work In Progress are A600, and A2000 CPU slot. 
