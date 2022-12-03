@@ -13,3 +13,5 @@ You don't need (or should) use sudo all the time. Read [Use of Sudo](use-of-sudo
 [How to install](Musashi-and-Emu68-on-the-same-µSD,-booting-from-the-same-drive) Musashi and Emu68 on the same µSD, booting from the same drive
 
 [How to mount](How-to-mount-FAT32-partition-from-Musashi) FAT32 partition from Musashi
+
+[Sharing](Sharing-in-Linux-a-'virtual'-Amiga-partition-(inside-0x76-one)-from-Musashi) an Emu68 partition from Musashi
