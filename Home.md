@@ -9,3 +9,5 @@ Find the walkthrough for setting up [RTG here](setup-rtg)
 The guide for setting up an HDF that can be shared between both the amiga side and Linux side is [here](Creating-and-using-a-shared-HDF)  
 
 You don't need (or should) use sudo all the time. Read [Use of Sudo](use-of-sudo) to see exactly when to and not to use it.
+
+[How to install](Musashi-and-Emu68-on-the-same-µSD,-booting-from-the-same-drive) Musashi and Emu68 on the same µSD, booting from the same drive
