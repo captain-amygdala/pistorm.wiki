@@ -11,3 +11,5 @@ The guide for setting up an HDF that can be shared between both the amiga side a
 You don't need (or should) use sudo all the time. Read [Use of Sudo](use-of-sudo) to see exactly when to and not to use it.
 
 [How to install](Musashi-and-Emu68-on-the-same-µSD,-booting-from-the-same-drive) Musashi and Emu68 on the same µSD, booting from the same drive
+
+[How to mount](How-to-mount-FAT32-partition-from-Musashi) FAT32 partition from Musashi
