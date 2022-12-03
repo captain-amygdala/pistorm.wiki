@@ -14,4 +14,4 @@ You don't need (or should) use sudo all the time. Read [Use of Sudo](use-of-sudo
 
 [How to mount](How-to-mount-FAT32-partition-from-Musashi) FAT32 partition from Musashi
 
-[Sharing in Linux](Sharing-in-Linux-a-'virtual'-Amiga-partition-(inside-0x76-one)-from-Musashi) an Emu68 partition from Musashi
+[Sharing an Emu68 partition](Sharing-in-Linux-a-'virtual'-Amiga-partition-(inside-0x76-one)-from-Musashi) in Linux from Musashi
