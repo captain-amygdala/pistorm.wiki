@@ -251,7 +251,7 @@ putting inside this text:  
     
     wait -f
     
-    sudo reboot`
+    sudo reboot
 
 
 Save and close with Ctrl-X and press 'Y'.
