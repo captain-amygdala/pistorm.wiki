@@ -1,5 +1,7 @@
 # SHARED AMIGA/LINUX HDF
 
+### **IMPORTANT NOTE: This guide is made for the BUSTER version of the Rapsberry Pi OS. The necessary options for the BULSSEYE version will be included shortly.**
+
 Index: 
 * [Compiling and installing AFFS LKM](#Compiling-and-installing-AFFS-LKM)
 * [Setting up and partitioning the shared HDF](#Setting-up-and-partitioning-the-shared-HDF)
